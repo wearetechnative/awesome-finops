@@ -63,7 +63,8 @@ A curated list with verything awesome on FinOps
 ## Videos
 
 - [FinOps Explained](https://www.youtube.com/watch?v=4CoJr7cjeZ4): A short video explaining FinOps and its benefits.
-- [Cloud Financial Management: AWS Cost Explorer](https://www.youtube.com/watch?v=4726eV2Z2Rk): A tutorial on using AWS Cost Explorer for cloud financial management.
+- [Cloud Financial Management: AWS Cost Explorer](https://www.youtube.com/watch?v=4726eV2Z2Rk): A tutorial on
+- - [CWLogAudit](https://cwlog.dkvv.click): Browser-based analysis of AWS CloudWatch Logs metadata exports for storage estimates and dry-run retention review.using AWS Cost Explorer for cloud financial management.
 
 ## Communities
 
